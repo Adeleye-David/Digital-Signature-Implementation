@@ -1,0 +1,99 @@
+# ============ ENVIRONMENT & CONFIGURATION ============
+# Never commit sensitive data like private keys
+.env
+.env.local
+.env.*.local
+.env.prod
+.env.production
+
+# ============ FOUNDRY BUILD ARTIFACTS ============
+# Forge generates compiled contracts and artifacts
+cache/
+out/
+
+# Foundry broadcast logs (except the broadcast directory itself)
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# ============ NODE.JS & DEPENDENCIES ============
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ============ IDE & EDITOR ============
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.vim/
+
+# ============ OS-SPECIFIC FILES ============
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# ============ DEVELOPMENT & TESTING ============
+# Local development files
+.anvil-accounts
+.foundry/
+coverage/
+coverage.json
+lcov.info
+
+# ============ DEPLOYMENT & MIGRATION ============
+# Deployment history and logs
+deployments/
+.deployments
+migrations/broadcast.log
+
+# ============ LOGS ============
+*.log
+logs/
+*.log.json
+
+# ============ TEMPORARY FILES ============
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+
+# ============ SECRETS & CREDENTIALS ============
+# Various secret management files
+.secrets
+secrets/
+private_keys/
+*.pem
+*.key
+
+# ============ BUILD OUTPUT ============
+dist/
+build/
+target/
+bin/
+
+# ============ PROJECT-SPECIFIC ============
+# Solidity compiler cache
+solc_outputs/
+
+# Test coverage reports
+coverage/
+*.lcov
+
+# Hardhat/Truffle specific
+artifacts/
+contract_addresses.json
+
+# ============ DOCUMENTATION ============
+docs/
